@@ -6,7 +6,7 @@ The method for getting the SQL Server stack on Mac OS X is pretty much the same 
 
 Recently, I have built on the article above and written another on how to use Ruby Enterprise Edition with the SQL Server stack. The title is "Installing REE With The Snow Leopard SQL Server Stack":http://www.metaskills.net/2009/10/27/installing-ree-with-the-snow-leopard-sql-server-stack
 
-Although untested and not for the faint of heard, if you want to use the Mac's installed ruby with a custom version of unixODBC (perhaps installed into /usr/local) then Jacob Riff has written up his process for getting the stack up in Snow Leopard under this scenario.
+Although untested and not for the faint of heart, if you want to use the Mac's installed ruby with a custom version of unixODBC (perhaps installed into /usr/local) then Jacob Riff has written up his process for getting the stack up in Snow Leopard under this scenario. This also avoids the segfaults that iODBC causes.
 
 "Using ruby-odbc with unixODBC on Snow Leopard":http://digitaljacob.riff.dk/2009/10/26/using-ruby-odbc-with-unixodbc-on-snow-leopard/ 
 
