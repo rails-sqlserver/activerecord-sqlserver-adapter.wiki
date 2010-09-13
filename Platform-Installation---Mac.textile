@@ -12,12 +12,6 @@ h2. MacPorts Base Using RVM For Additional Rubies __[tested]__
 
 Being the maintainer of the SQL Server adapter, this is the setup I use with RVM to install additional ruby interpreters with the unixODBC ruby gem. "The RVM Ruby API - Setting Up A CI System For The SQL Server Adapter":http://metaskills.net/2010/7/30/the-rvm-ruby-api
 
-h2. Mac's Native w/Custom unixODBC __[untested]__
-
-Although untested and not for the faint of heart, if you want to use the Mac's installed ruby with a custom version of unixODBC (perhaps installed into /usr/local) then Jacob Riff has written up his process for getting the stack up in Snow Leopard under this scenario. This also avoids the segfaults that iODBC causes.
-
-"Using ruby-odbc with unixODBC on Snow Leopard":http://digitaljacob.riff.dk/2009/10/26/using-ruby-odbc-with-unixodbc-on-snow-leopard/ 
-
 h2. Mac's Native w/iODBC __[tested]__
 
 Using the built in iODBC with Mac OS 10.6.0 will cause a segmentation fault with FreeTDS.  A patch is available at "iODBC.org":http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/Downloads
