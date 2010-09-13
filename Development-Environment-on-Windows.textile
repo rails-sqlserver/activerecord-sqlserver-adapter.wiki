@@ -1,4 +1,4 @@
-I tried to test the adapter on Windows and thought it would be a good idea to document my steps.
+I tried to test the new adapterfor Rails3  on Windows and thought it would be a good idea to document my steps.
 I didn't know where to put my documentation, so I created a new entry here in the wiki.  
 ( please tell me if I should put these information elsewhere ..  maybe I should create an Issue ?)
 -------------------------
