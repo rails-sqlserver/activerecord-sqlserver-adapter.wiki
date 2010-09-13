@@ -63,3 +63,12 @@ index b212e7c..5f87898 100644
 
 -------------------------------
 25.06.2010
+
+rake test
+
+  1) Error:
+test: For DatabaseStatements altering isolation levels should barf if the requested isolation level is not valid. (AdapterTestSqlserver):
+ActiveRecord::StatementInvalid: ODBC::Error: 22008 (242) [Microsoft][SQL Native Client][SQL Server]Bei der Konvertierung eines char-Datentyps in einen datetime-Datentyp liegt der datetime-Wert außerhalb des gültigen Bereichs.: INSERT INTO [tasks] ([id], [starting], [ending]) VALUES (1, '2005-03-30 07:30:00.000', '2005-03-30 09:30:00.000')
+..
+C:/RailsTest/rails3test/vendor/rails/activerecord/lib/active_record/connection_adapters/abstract/database_statements.rb:239:in `insert_fixture'
+
