@@ -148,7 +148,7 @@ h3. Install ruby-odbc
 ruby-odbc is the ruby binding to the UnixODBC library.
 On Ubuntu install the package libodbc-ruby1.8
 
-@sudo apt-get install libbodbc-ruby1.8@
+@sudo apt-get install libodbc-ruby1.8@
 
 h3. Install Required Gems
 
