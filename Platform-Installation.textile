@@ -2,23 +2,23 @@ h2. Mac OS X
 
 Headings that have a *tested* after it have been confirmed to pass all the adapters test suite. If you have found that a method that is marked as *untested* does pass all the tests, please let us know and/or update the wiki.
 
-h3. MacPorts 1.8/1.9 *tested*
+h3. MacPorts 1.8/1.9 __[tested]__
 
 The method for getting the SQL Server stack on Mac OS X is pretty much the same no matter which OS version you have. This article covers some of the finer points of Snow Leopard and x86_64 compatibility but can be applied to pretty much any version that MacPorts targets. 
 
 "The Ultimate OS X Snow Leopard Stack For Rails Development: <br/>x86_64, MacPorts, Ruby 1.8/1.9, SQL Server & More":http://www.metaskills.net/2009/9/5/the-ultimate-os-x-snow-leopard-stack-for-rails-development-x86_64-macports-ruby-1-8-1-9-sql-server-more
 
-h3. MacPorts Base w/REE (Ruby Enterprise Edition) *tested*
+h3. MacPorts Base w/REE (Ruby Enterprise Edition) __[tested]__
 
 Recently, I have built on the article above and written another on how to use Ruby Enterprise Edition with the SQL Server stack. The title is "Installing REE With The Snow Leopard SQL Server Stack":http://www.metaskills.net/2009/10/27/installing-ree-with-the-snow-leopard-sql-server-stack
 
-h3. Mac's Native w/Custom unixODBC *untested*
+h3. Mac's Native w/Custom unixODBC __[untested]__
 
 Although untested and not for the faint of heart, if you want to use the Mac's installed ruby with a custom version of unixODBC (perhaps installed into /usr/local) then Jacob Riff has written up his process for getting the stack up in Snow Leopard under this scenario. This also avoids the segfaults that iODBC causes.
 
 "Using ruby-odbc with unixODBC on Snow Leopard":http://digitaljacob.riff.dk/2009/10/26/using-ruby-odbc-with-unixodbc-on-snow-leopard/ 
 
-h3. Mac's Native w/iODBC *untested*
+h3. Mac's Native w/iODBC __[untested]__
 
 Using the built in iODBC with Mac OS 10.6.0 will cause a segmentation fault with FreeTDS.  A patch is available at "iODBC.org":http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/Downloads
 
@@ -26,7 +26,7 @@ bq.. This package contains a bug-fix for the version of iODBC provided by Apple,
 
 Mac OS X (10.5 Leopard, 10.6 Snow Leopard)	iodbc-usr-sdk.zip
 
-h3. Homebrew All The Way w/unixODBC *untested*
+h3. Homebrew All The Way w/unixODBC __[untested]__
 
 Hugh Evans wrote a simple article that details how far HomeBrew has come and possibly how simple it is to use now for the adapter.
 
