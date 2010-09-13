@@ -100,7 +100,7 @@ The template for an odbc.ini entry is:
 
 <pre>
 [dsn] #this is the name you use for the 'dsn' field in your rails database.yml
-Drive = FreeTDS
+Driver = FreeTDS
 Description = ODBC connection via FreeTDS
 Trace = No
 Servername = myserver # This is the name of an entry in your /etc/freetds/freetds.conf file
@@ -137,7 +137,7 @@ h3. Test UnixODBC
 You can test your ODBC configuration with the isql command. For example:
 
 <pre>
-isql -V project_development database_username password
+isql -v project_development database_username password
 SQL> select count(*) from people;
 </pre>
 
