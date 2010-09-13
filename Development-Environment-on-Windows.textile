@@ -139,3 +139,13 @@ but in which format ???
 - short english format
 - in the locale of the db 
 - as ISO8601 format  ???
+
+
+Searching Lighthouse for datetime related problems:
+"Format two-digit years correctly ":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/2019
+"before_type_cast not available for datetime fields":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/3973
+"ActiveRecord does not write invalid datetime and timestamp data when enable time zone support ":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/3630
+"TimeWithZone comparison fails for distinct instances of same time ":TimeWithZone comparison fails for distinct instances of same time 
+"quoted_date converts time objects to default_timezone":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/2946
+
+"RFC3339":http://www.ietf.org/rfc/rfc3339.txt
