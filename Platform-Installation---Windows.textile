@@ -1,3 +1,11 @@
+h2. Windows MS ODBC Problems?
+
+If you are finding that your column data (national varchar, text, decimal, etc) is coming back as binary or the data is truncated with "\000\000" or "\000"? The solution – when setting up your ODBC Datasource (DSN) in odbcad32.exe make sure that:
+
+  "Perform translation for character data" is OFF. 
+  "Use regional settings when outputting currency, numbers, dates and times" is OFF. 
+
+
 h2. Ruby 1.9.1 on Rails 2.3.5 on Windows XP  
 [currently under test / March 2010]
 
