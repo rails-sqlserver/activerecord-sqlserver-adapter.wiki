@@ -35,7 +35,7 @@ production:
 
 h2. Homebrew Project-Specific RVM, Passenger, ENV Vars
 
-I believe this was put together by Evan Light and Brennan Dunn and looks like a nice install.
+Put together by Brennan Dunn.
 
 "Homebrew Project-Specific RVM, Passenger, ENV Vars":http://gist.github.com/279686
 
