@@ -1,0 +1,54 @@
+I tried to test the adapter on Windows and thought it would be a good idea to document my steps.
+I didn't know where to put my documentation, so I created a new entry here in the wiki.  
+( please tell me if I should put these information elsewhere ..  maybe I should create an Issue ?)
+-------------------------
+- Testing  sqlserver-adapter 3.0.0.beta1 with rails v3.0.0.beta4  on Windows XP on SQL Server 2005 (German)
+
+----  24.06.2010
+>>ruby -v
+ruby 1.9.1p378 (2010-01-10 revision 26273) [i386-mingw32]
+
+>> cd \
+>> mkdir \RailsTest
+>> cd \RailsTest
+>> rails rails3test
+
+>> git clone git://github.com/rails/rails.git rails3test/vendor/rails 
+>> git clone git://github.com/rails-sqlserver/2000-2005-adapter.git rails3/vendor/plugins/adapters/sqlserver
+
+>> cd rails3test
+>> cd vendor\plugings\adapters\sqlserver
+
+>> git branch adapter_test_on_windows
+>> git checkout adapter_test_on_windows
+
+
+>> set RAILS_SOURCE=../../../rails      # see sqlserver_helper.rb
+
+>> gem install bundler
+...
+>> gem install shoulda --version 2.10.3
+...
+>> gem install tzinfo
+...
+>> gem install arel
+Successfully installed activesupport-3.0.0.beta4   
+Successfully installed arel-0.4.0
+2 gems installed
+Installing ri documentation for activesupport-3.0.0.beta4...
+Installing ri documentation for arel-0.4.0...
+Updating class cache with 2373 classes...
+Installing RDoc documentation for activesupport-3.0.0.beta4...
+Installing RDoc documentation for arel-0.4.0...
+
+>> gem install i18n
+...
+>>  [ Insert gem 'ruby-odbc' in gemfile ]                
+
+>> rake test
+
+C:/RailsTest/rails3test/vendor/rails/activerecord/lib/active_record/connection_adapters/abstract_adapter.rb:211:in `rescue in log': ODBC::Er
+ror: 37000 (2750) [Microsoft][SQL Native Client][SQL Server]Spalte oder Parameter Nr. 8: Die angegebene Spaltengenauigkeit 55 ist gr÷▀er als die maximale Genauigkeit 38.: CREATE TABLE [numeric_data] ([id] int NOT NULL IDENTITY(1,1) PRIMARY KEY, [bank_balance] decimal(10,2), [big_bank_balance] decimal(15,2), [world_population] decimal(10,0), [my_house_population] decimal(2,0), [decimal_number_with_default] decimal(3,2) DEFAULT 2.78, [temperature] float(8), [atoms_in_universe] decimal(55,0))  (ActiveRecord::StatementInvalid)
+
+decimal only allows 38 digits on SQL Server 2005
+
