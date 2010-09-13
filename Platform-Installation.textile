@@ -2,3 +2,4 @@ Headings that have a __*tested*__ after it have been confirmed to pass all the a
 
 [[Platform Installation - Mac]]
 [[Platform Installation - Ubuntu]]
+[[Platform Installation - Windows]]
