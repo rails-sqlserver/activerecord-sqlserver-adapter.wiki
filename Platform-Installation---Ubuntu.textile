@@ -135,9 +135,37 @@ returns the count of records in the people table.
 h2. Install ruby-odbc 
 
 ruby-odbc is the ruby binding to the UnixODBC library.
+
+h3. Install ruby-odbc from apt
+
 On Ubuntu install the package libodbc-ruby1.8
 
 @sudo apt-get install libodbc-ruby1.8@
+
+h3. Install ruby-odbc from source (when the installation from apt doesn't work)
+
+The ruby-odbc library is available in the apt repository and the version in apt has worked in the past, but if the ruby-odbc layer returns an error like
+@ODBC::Error: INTERN (0) [RubyODBC]Cannot allocate SQLHENV@
+then try installing from source. 
+
+The version in apt is compiled to dynamically load the odbc library at run time. This allows ruby-odbc to pick between the iODBC library and the UnixODBC library. There are cases where ruby-odbc is unable to load the UnixODBC library at run time. This behavior can be changed at compile time.
+
+First remove the apt package if you installed it.
+@sudo apt-get remove librubyodbc-ruby1.8@
+
+Get the latest source package from http://www.ch-werner.de/rubyodbc/.
+
+Follow the instructions in the README, using the following command to disable dynamically loading the odbc library at runtime (the --disable-dlopen is the key bit):
+
+@ruby -Cext extconf.rb --disable-dlopen@
+
+h3. Test ruby-odbc using irb
+<pre>
+irb > require 'odbc'
+irb > ODBC.connect("dsn", "username", "password")
+</pre>
+
+If you don't get an error ruby-odbc is good to go.
 
 h2. Install The Rails Adapter
 
