@@ -1,0 +1,6 @@
+
+h2. Mac OS X
+
+The method for getting the SQL Server stack on Mac OS X is pretty much the same no matter which OS version you have. This article covers some of the finer points of Snow Leopard and x86_64 compatibility but can be applied to pretty much any version that MacPorts targets. 
+
+"The Ultimate OS X Snow Leopard Stack For Rails Development: <br/>x86_64, MacPorts, Ruby 1.8/1.9, SQL Server & More":http://www.metaskills.net/2009/9/5/the-ultimate-os-x-snow-leopard-stack-for-rails-development-x86_64-macports-ruby-1-8-1-9-sql-server-more
