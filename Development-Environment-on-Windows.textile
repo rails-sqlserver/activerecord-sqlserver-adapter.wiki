@@ -143,3 +143,10 @@ But I have still a lot of failing tests in rails. All Tests on tables with times
 
 Ticket and patch in:
 "Lighthouse #5019":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/5019-patch-insert_fixtures-casts-timenow-to-string-for-timestamp_columns#ticket-5019-2
+
+-------
+Now at  2378 tests, 7891 assertions, 19 failures, 37 errors, 0 skips  
+
+Most errors are : 
+
+ActiveRecord::StatementInvalid: ODBC::Error: 37000 (156) [Microsoft][SQL Native Client][SQL Server]Falsche Syntax in der N婥 des 'DISTINCT'-Schl��lwortes.: SELECT TOP (1) DISTINCT [companies].id FROM 
