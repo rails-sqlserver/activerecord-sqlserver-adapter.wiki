@@ -50,7 +50,7 @@ instance. In this case no 'instance' parameter is required.
   host = endor
   port = 1433
   tds version = 8.0
-  client charset = UTF-8@
+  client charset = UTF-8
 </pre>
 
 h3. Test FreeTDS 
