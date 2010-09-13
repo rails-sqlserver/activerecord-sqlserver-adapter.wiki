@@ -16,3 +16,23 @@ OK, assuming that is done, here is the new databases.rake task. A few key points
 
 <script src="http://gist.github.com/526020.js"></script>
 
+h2. Settings up a Cygwin SSH server
+
+There are a bunch of places on the web describing how to install a Cygwin SSH server, but here's a quick rundown of what you need to do. 
+
+# Download the Cygwin installer: "http://www.cygwin.com/setup.exe":http://www.cygwin.com/setup.exe
+# Install the openssh package. 
+# After the install is finished, open up a Cygwin command prompt and type:
+ @ssh-host-config@
+# You'll answer yes to all of the prompts (I think)
+# Start the sshd service by running: 
+ @net start sshd@
+
+h2. SQL Server 2005/2008 testing
+
+The scptxfr utility used above by Ken is only provided with SQL Server 2000. If you're using 2005/2008, I suggest you use SMOscript. It's one of the only utilities I've found that provides the same scptxfr-like functionality that we need for cloning our DB structure when testing.
+
+You can download SMOscript at: "http://www.devio.at/index.php/smoscript":http://www.devio.at/index.php/smoscript
+
+I suggest putting SMOscript in your PATH, and modifying the above 2 scptxfr references to instead be:
+@ssh.exec! "smoscript -s #{osql_scptxfr_host} -d #{database_name} -f #{structure_filepath}"@
