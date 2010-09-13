@@ -142,4 +142,4 @@ after the last change to quoted_date mosts test from the sql-server-adapter are 
 But I have still a lot of failing tests in rails. All Tests on tables with timestamp (created_at, updated_at) are failing due to the wrong dateformat.
 
 Ticket and patch in:
-Lighthouse:"https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/5019-patch-insert_fixtures-casts-timenow-to-string-for-timestamp_columns#ticket-5019-2"
+"Lighthouse":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/5019-patch-insert_fixtures-casts-timenow-to-string-for-timestamp_columns#ticket-5019-2
