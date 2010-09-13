@@ -37,6 +37,7 @@ production:
   dsn: DRIVER=/opt/local/lib/libtdsodbc.so;SERVER=server_goes_here;DATABASE=database_goes_here;UID=sa;PWD=password_goes_here
 
 
+
 h3. Homebrew All The Way w/unixODBC __[untested]__
 
 Hugh Evans wrote a simple article that details how far HomeBrew has come and possibly how simple it is to use now for the adapter.
