@@ -15,6 +15,7 @@ ruby 1.9.1p378 (2010-01-10 revision 26273) [i386-mingw32]
 
 >> git clone git://github.com/rails/rails.git rails3test/vendor/rails 
 >> git clone git://github.com/rails-sqlserver/2000-2005-adapter.git rails3/vendor/plugins/adapters/sqlserver
+>> git clone git://github.com/rails-sqlserver/arel.git rails3test/vendor/arel
 
 >> cd rails3test
 >> cd vendor\plugings\adapters\sqlserver
@@ -24,23 +25,11 @@ ruby 1.9.1p378 (2010-01-10 revision 26273) [i386-mingw32]
 
 
 >> set RAILS_SOURCE=../../../rails      # see sqlserver_helper.rb
+>> set AREL_SOURCE=../../../arel
 
 >> gem install bundler
-...
 >> gem install shoulda --version 2.10.3
-...
 >> gem install tzinfo
-...
->> gem install arel
-Successfully installed activesupport-3.0.0.beta4   
-Successfully installed arel-0.4.0
-2 gems installed
-Installing ri documentation for activesupport-3.0.0.beta4...
-Installing ri documentation for arel-0.4.0...
-Updating class cache with 2373 classes...
-Installing RDoc documentation for activesupport-3.0.0.beta4...
-Installing RDoc documentation for arel-0.4.0...
-
 >> gem install i18n
 ...
 >>  [ Insert gem 'ruby-odbc' in gemfile ]                
