@@ -1,25 +1,23 @@
-h2. Ubuntu Installation Notes
-
-h3. Configure SQL Server 2008 
+h2. Configure SQL Server 2008 
 
 By default the server does not listen on a TCP port. Enable it following
 these "instructions.":http://msdn.microsoft.com/en-us/library/bb909712.aspx
 
-h3. FreeTDS 
+h2. FreeTDS 
 
 This package implements the TDS protocol between SQL Server and the Ubuntu box.
 The Ubuntu packages for this are:
 
 @sudo apt-get install freetds-dev tdsodbc@
 
-h3. UnixODBC 
+h2. UnixODBC 
 
 This package implements and ODBC layer over FreeTDS The Ubuntu packages for
 this are:
 
 @sudo apt-get install unixodbc unixodbc-dev@
 
-h3. Configure FreeTDS 
+h2. Configure FreeTDS 
 
 FreeTDS needs a configuration file named /etc/freetds/freetds.conf. 
 
@@ -44,7 +42,7 @@ instance. In this case no 'instance' parameter is required.
   client charset = UTF-8
 </pre>
 
-h3. Test FreeTDS 
+h2. Test FreeTDS 
 
 Use the command line client sqsh to test your FreeTDS configuration.
 
@@ -65,7 +63,7 @@ A sqsh prompt should open up.
 
 You should see the result of the count.
 
-h3. Configure UnixODBC 
+h2. Configure UnixODBC 
 
 Tell UnixODBC where the FreeTDS driver is. In /etc/odbcinst.ini put the
 following:
@@ -80,7 +78,7 @@ CPReuse         =
 FileUsage       = 1
 </pre>
 
-h3. Create the ODBC entries for you databases
+h2. Create the ODBC entries for you databases
 
 ODBC DSN entries are defined in /etc/odbc.ini.
 
@@ -123,7 +121,7 @@ Servername = production
 Database = project_production
 </pre>
 
-h3. Test UnixODBC 
+h2. Test UnixODBC 
 
 You can test your ODBC configuration with the isql command. For example:
 
@@ -134,14 +132,14 @@ SQL> select count(*) from people;
 
 returns the count of records in the people table.
 
-h3. Install ruby-odbc 
+h2. Install ruby-odbc 
 
 ruby-odbc is the ruby binding to the UnixODBC library.
 On Ubuntu install the package libodbc-ruby1.8
 
 @sudo apt-get install libodbc-ruby1.8@
 
-h3. Install Required Gems
+h2. Install Required Gems
 
 This adapter uses the dbi and dbd-odbc gems. It requires specific versions of
 those gems. Follow the Installation instructions in the adapter's README, located here:
@@ -149,7 +147,7 @@ those gems. Follow the Installation instructions in the adapter's README, locate
 
 Scroll down to the "Installation" section.
 
-h3. Setup your database.yml 
+h2. Setup your database.yml 
 
 The database.yml setup is pretty simple. There is a special case for the 'test'
 entry. If your test database name doesn't match the DSN name for that database
@@ -182,7 +180,7 @@ test:
   encoding: utf8
 </pre>
 
-h3. Test that the application can talk to the database 
+h2. Test that the application can talk to the database 
 
 Enter the console and query a table using active_record:
 
@@ -191,7 +189,7 @@ script/console
 > Person.count
 </pre>
 
-h3. One last bit of Rails hackery.
+h2. One last bit of Rails hackery.
 
 There are several places where Rails' lib/tasks/database.rake assumes it is
 installed on windows and calls oslq. The test:purge task does this so you can't
