@@ -102,3 +102,35 @@ bc.     def quoted_date(value)@
                  super
              end
         end
+
+Now down to 27 errors:
+169 tests, 370 assertions, 2 failures, 27 errors, 0 skips
+rake aborted!
+
+The first error is in test: For chronic data types with a usec finding existing DB objects should find 003 millisecond in the DB with before and after casting. (AdapterTestSqlserver):
+bc. ActiveRecord::StatementInvalid: ODBC::Error: 22008 (242) [Microsoft][SQL Native Client][SQL Server]Bei der Konvertierung eines char-Datentyps in einen datetime-Datentyp liegt der datetime-Wert außerhalb des gültigen Bereichs.: DELETE FROM [sql_server_chronics] WHERE [datetime] = '2012-12-31 10:24:36.003'
+
+bc.       setup do
+        @time = Time.now
+        @db_datetime_003 = '2012-12-31 10:24:36.003'
+        @db_datetime_123 = '2012-12-31 10:24:36.123'
+        @all_datetimes = [@db_datetime_003, @db_datetime_123]
+        @all_datetimes.each do |datetime|
+          @connection.execute("INSERT INTO [sql_server_chronics] ([datetime]) VALUES('#{datetime}')")
+        end
+      end
+
+This test tries to insert dates in the american dateformat in my database running on german language... Fail ;-)
+
+When I change  @db_datetime_003 to an ISO8601 format  '2012-12-31T10:24:36.003'
+the test fails too:
+bc. test: For chronic data types with a usec finding existing DB objects should find 003 millisecond in the DB with before and after casting. (AdapterTestSqlserver) [C:/RailsTest/rails3test/vendor/plugins/adapters/sqlserver/test/cases/adapter_test_sqlserver.rb:225]:
+<"2012-12-31T10:24:36.003"> expected but was
+<"2012-12-31 10:24:36.003">.
+
+the test:
+bc. assert_equal @db_datetime_003, existing_003.datetime_before_type_cast
+
+so the test is comparing to a string and assumes that datetime_before_type_cast is also a string ?!?!
+
+
