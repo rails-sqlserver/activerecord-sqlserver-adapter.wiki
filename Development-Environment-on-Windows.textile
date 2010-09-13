@@ -73,29 +73,7 @@ rake aborted!
 
 and most of them failing due to the DateTime Format   !!!!
 
-modified quoted_date :
-
-bc.     def quoted_date(value)@
-         if value.acts_like?(:time)@
-			if value.respond_to?(:usec) && value.usec != 0
-			  if sqlserver_2008?
-				value.iso8601(6)
-			  else
-				value.utc.iso8601(6)
-			  end
-			else
-			  if sqlserver_2008?
-			       value.iso8601
-			  else
-			       value.utc.iso8601
-			  end
-			end
-              else
-                 super
-             end
-        end
-
-Now down to 27 errors:
+I modified quoted_date, Now down to 27 errors:
 169 tests, 370 assertions, 2 failures, 27 errors, 0 skips
 rake aborted!
 
@@ -157,3 +135,9 @@ Searching Lighthouse for datetime related problems:
 "quoted_date converts time objects to default_timezone":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/2946
 
 "RFC3339":http://www.ietf.org/rfc/rfc3339.txt
+
+30.06.2010
+
+after the last change to quoted_date mosts test from the sql-server-adapter are running fine.
+But I have still a lot of failing tests in rails. All Tests on tables with timestamp (created_at, updated_at) are failing due to the wrong dateformat.
+
