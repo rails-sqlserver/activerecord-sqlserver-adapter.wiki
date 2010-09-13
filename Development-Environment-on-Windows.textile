@@ -45,24 +45,8 @@ C:/RailsTest/rails3test/vendor/rails/activerecord/lib/active_record/connection_a
 ror: 37000 (2750) [Microsoft][SQL Native Client][SQL Server]Spalte oder Parameter Nr. 8: Die angegebene Spaltengenauigkeit 55 ist gr÷▀er als die maximale Genauigkeit 38.: CREATE TABLE [numeric_data] ([id] int NOT NULL IDENTITY(1,1) PRIMARY KEY, [bank_balance] decimal(10,2), [big_bank_balance] decimal(15,2), [world_population] decimal(10,0), [my_house_population] decimal(2,0), [decimal_number_with_default] decimal(3,2) DEFAULT 2.78, [temperature] float(8), [atoms_in_universe] decimal(55,0))  (ActiveRecord::StatementInvalid)
 
 decimal only allows 38 digits on SQL Server 2005
-changed in 
-C:\RailsTest\rails3test\vendor\rails\activerecord\test\schema\schema.rb
 
-bc. diff --git a/activerecord/test/schema/schema.rb b/activerecord/test/schema/schema.rb
-index b212e7c..5f87898 100644
---- a/activerecord/test/schema/schema.rb
-+++ b/activerecord/test/schema/schema.rb
-@@ -313,8 +313,8 @@ ActiveRecord::Schema.define do
-     t.decimal :my_house_population, :precision => 2, :scale => 0
-     t.decimal :decimal_number_with_default, :precision => 3, :scale => 2, :default => 2.78
-     t.float   :temperature
--    # Oracle supports precision up to 38
--    if current_adapter?(:OracleAdapter)
-+    # Oracle and Microsoft supports precision up to 38
-+    if current_adapter?(:OracleAdapter) || current_adapter?(:SQLServerAdapter)
-       t.decimal :atoms_in_universe, :precision => 38, :scale => 0
-     else
-       t.decimal :atoms_in_universe, :precision => 55, :scale => 0
+see https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/4967
 
 -------------------------------
 25.06.2010
