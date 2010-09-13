@@ -1,8 +1,10 @@
-h1.Ruby 1.9.1 on Rails 2.3.5 on Windows XP  [currently under test March 2010]
+h2. Ruby 1.9.1 on Rails 2.3.5 on Windows XP  
+[currently under test / March 2010]
 
 Before installing activerecord-sqlserver-adapter you have to install the "ruby-odbc gem":http://www.ch-werner.de/rubyodbc/
 But beware ! It needs a C - compiler for installation. 
-Either you have a ten year old Microsoft MSVC++ 6.0 Compiler or better you may install the "Ruby Development Kit":http://wiki.github.com/oneclick/rubyinstaller/development-kit first.
+Either you have a ten year old Microsoft MSVC++ 6.0 Compiler 
+or better you may install the "Ruby Development Kit":http://wiki.github.com/oneclick/rubyinstaller/development-kit first.
 
 So step by step:
 
