@@ -18,8 +18,10 @@ ruby 1.9.1p378 (2010-01-10 revision 26273) [i386-mingw32]
 >> git clone git://github.com/rails-sqlserver/arel.git rails3test/vendor/arel
 
 >> cd rails3test
->> cd vendor\plugings\adapters\sqlserver
+>> cd arel
+>> git checkout origin/sqlserver
 
+>> cd vendor\plugings\adapters\sqlserver
 >> git branch adapter_test_on_windows
 >> git checkout adapter_test_on_windows
 
