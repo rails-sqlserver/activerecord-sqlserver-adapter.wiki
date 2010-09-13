@@ -31,7 +31,6 @@ So step by step:
     end 
 #  ??Create an activecontroller??
     class CustomerController < ApplicationController
-
        def index
            @customers = Customer.find(:all, :conditions => ["CustName LIKE 'Klaus%'"])
            respond_to do |format|
@@ -39,8 +38,9 @@ So step by step:
            end    
       end
    end 
-
 # ??StartRails:?? ruby script\server
 
 and voilá : I get the error message : "failed to allocate memory"
 ok, stay tuned I will do my best to find the failure cause
+
+Update: the problem comes from a ntext column in my table ...
