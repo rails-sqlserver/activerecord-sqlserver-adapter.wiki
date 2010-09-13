@@ -16,21 +16,29 @@ ruby 1.9.1p378 (2010-01-10 revision 26273) [i386-mingw32]
 >> cd \RailsTest
 >> rails rails3test
 
->> git clone git://github.com/rails/rails.git rails3test/vendor/rails 
->> git clone git://github.com/rails-sqlserver/2000-2005-adapter.git rails3/vendor/plugins/adapters/sqlserver
->> git clone git://github.com/rails-sqlserver/arel.git rails3test/vendor/arel
+>> git clone git://github.com/rails-sqlserver/arel.git      rails3test/vendor/arel
+>> git clone git://github.com/rails/rails.git                     rails3test/vendor/arel/vendor/rails 
+>> git clone git://github.com/rails-sqlserver/2000-2005-adapter.git      rails3/vendor/plugins/adapters/sqlserver
 
 >> cd rails3test
+
 >> cd arel
 >> git checkout origin/sqlserver
+
+>> cd vendor/rails
+>> git checkout 
 
 >> cd vendor\plugings\adapters\sqlserver
 >> git branch adapter_test_on_windows
 >> git checkout adapter_test_on_windows
 
 
->> set RAILS_SOURCE=../../../rails      # see sqlserver_helper.rb
->> set AREL_SOURCE=../../../arel
+>> set AREL_SOURCE=C:/RailsTest/rails3test/vendor/arel/
+>> set RAILS_SOURCE=C:/RailsTest/rails3test/vendor/arel/vendor/rails      # see sqlserver_helper.rb
+>> set ARSQLSERVER_SOURCE=C:/RailsTest/rails3test/vendor/plugings/adapters/sqlserver      # 
+
+## Forward slashes on Windows ?!?!
+
 
 >> gem install bundler
 >> gem install shoulda --version 2.10.3
