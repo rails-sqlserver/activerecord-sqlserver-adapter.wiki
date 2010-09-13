@@ -1,0 +1,44 @@
+h1.Ruby 1.9.1 on Rails 2.3.5 on Windows XP  [currently under test March 2010]
+
+Before installing activerecord-sqlserver-adapter you have to install the "ruby-odbc gem":http://www.ch-werner.de/rubyodbc/
+But beware ! It needs a C - compiler for installation. 
+Either you have a ten year old Microsoft MSVC++ 6.0 Compiler or better you may install the "Ruby Development Kit":http://wiki.github.com/oneclick/rubyinstaller/development-kit first.
+
+So step by step:
+
+# "Install devkit":http://wiki.github.com/oneclick/rubyinstaller/development-kit
+# gem install ruby-odbc
+# gem install activerecord-sqlserver-adapter
+# ??Maybe install??
+    "Microsoft SQL Server 2005 Native Client":http://www.microsoft.com/downloads/details.aspx?FamilyID=536fd7d5-013f-49bc-9fc7-77dede4bb075&displaylang=en
+        "Microsoft SQL Server 2008 Native Client":http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=b33d2c78-1059-4ce2-b80d-2343c099bcb4
+# "Create a ODBC Data Source":http://msdn.microsoft.com/en-us/library/ms714024(VS.85).aspx 
+# ??Modify database.yml??
+     development:
+        adapter: sqlserver
+       database: MyDatabase
+       dsn: dsn_MyDatabase
+       mode: odbc
+       username: TestUser
+       password: xxxxx
+      encoding: utf8  
+# ??Create an activemodel??
+    class Customer < ActiveRecord::Base
+       set_table_name "dbo.Customer"
+       set_primary_key "CustomerID"
+    end 
+#  ??Create an activecontroller??
+    class CustomerController < ApplicationController
+
+       def index
+           @customers = Customer.find(:all, :conditions => ["CustName LIKE 'Klaus%'"])
+           respond_to do |format|
+                format.html
+           end    
+      end
+   end 
+
+# ??StartRails:?? ruby script\server
+
+and voilá : I get the error message : "failed to allocate memory"
+ok, stay tuned I will do my best to find the failure cause
