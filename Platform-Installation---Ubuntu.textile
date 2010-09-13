@@ -139,10 +139,9 @@ On Ubuntu install the package libodbc-ruby1.8
 
 @sudo apt-get install libodbc-ruby1.8@
 
-h2. Install Required Gems
+h2. Install The Rails Adapter
 
-This adapter uses the dbi and dbd-odbc gems. It requires specific versions of
-those gems. Follow the Installation instructions in the adapter's README, located here:
+Follow the Installation instructions in the adapter's README, located here:
 "README":http://github.com/rails-sqlserver/2000-2005-adapter/tree/master
 
 Scroll down to the "Installation" section.
