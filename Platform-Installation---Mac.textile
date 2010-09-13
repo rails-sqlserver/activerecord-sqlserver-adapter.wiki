@@ -32,6 +32,13 @@ production:
   dsn: DRIVER=/opt/local/lib/libtdsodbc.so;SERVER=server_goes_here;DATABASE=database_goes_here;UID=sa;PWD=password_goes_here
 </pre>
 
+
+h2. Homebrew Project-Specific RVM, Passenger, ENV Vars
+
+I believe this was put together by Evan Light and Brennan Dunn and looks like a nice install.
+
+"Homebrew Project-Specific RVM, Passenger, ENV Vars":http://gist.github.com/279686
+
 h2. Homebrew All The Way w/unixODBC __[untested]__
 
 Hugh Evans wrote a simple article that details how far HomeBrew has come and possibly how simple it is to use now for the adapter.
