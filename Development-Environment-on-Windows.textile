@@ -71,4 +71,11 @@ test: For DatabaseStatements altering isolation levels should barf if the reques
 ActiveRecord::StatementInvalid: ODBC::Error: 22008 (242) [Microsoft][SQL Native Client][SQL Server]Bei der Konvertierung eines char-Datentyps in einen datetime-Datentyp liegt der datetime-Wert außerhalb des gültigen Bereichs.: INSERT INTO [tasks] ([id], [starting], [ending]) VALUES (1, '2005-03-30 07:30:00.000', '2005-03-30 09:30:00.000')
 ..
 C:/RailsTest/rails3test/vendor/rails/activerecord/lib/active_record/connection_adapters/abstract/database_statements.rb:239:in `insert_fixture'
+...
+
+169 tests, 231 assertions, 1 failures, 95 errors, 0 skips
+rake aborted!
+
+and most of them failing due to the DateTime Format   !!!!
+
 
