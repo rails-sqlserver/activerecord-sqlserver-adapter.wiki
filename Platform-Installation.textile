@@ -10,8 +10,11 @@ Although untested and not for the faint of heard, if you want to use the Mac's i
 
 "Using ruby-odbc with unixODBC on Snow Leopard":http://digitaljacob.riff.dk/2009/10/26/using-ruby-odbc-with-unixodbc-on-snow-leopard/ 
 
+Using the built in iODBC with Mac OS 10.6.0 will cause a segmentation fault with FreeTDS.  A patch is available at "iODBC.org":http://www.iodbc.org/dataspace/iodbc/wiki/iODBC/Downloads
 
+bq.. This package contains a bug-fix for the version of iODBC provided by Apple, installing in /usr; this is recommend for compiling interfaces such as Perl DBD::ODBC, the Ruby ODBC bridge and PHP:
 
+Mac OS X (10.5 Leopard, 10.6 Snow Leopard)	iodbc-usr-sdk.zip
 
 h2. Ubuntu Installation Notes
 
