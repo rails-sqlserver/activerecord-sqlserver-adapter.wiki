@@ -45,6 +45,14 @@ Hugh Evans wrote a simple article that details how far HomeBrew has come and pos
 "Homebrew, FreeTDS and RubyODBC":http://hughevans.net/2009/11/05/homebrew-ruby-odbc
 
 
+h3. Making Sure Your LOCALE setting is UTF-8
+
+Jon Kinney wrote this article on making sure your local settings are correct for the FreeTDS connection to SQL Server.
+
+"Change locale on os x snow leopard for FreeTDS functionality":http://jonkinney.com/articles/2009/11/23/change-locale-on-os-x-snow-leopard-for-freetds-functionality
+
+
+
 h2. Ubuntu Installation Notes
 
 h3. Configure SQL Server 2008 
