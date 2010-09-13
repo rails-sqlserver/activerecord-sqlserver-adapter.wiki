@@ -5,6 +5,8 @@ If you are finding that your column data (national varchar, text, decimal, etc) 
   "Perform translation for character data" is OFF. 
   "Use regional settings when outputting currency, numbers, dates and times" is OFF. 
 
+Thanks to @adamdennis for this.
+
 
 h2. Ruby 1.9.1 on Rails 2.3.5 on Windows XP  
 [currently under test / March 2010]
