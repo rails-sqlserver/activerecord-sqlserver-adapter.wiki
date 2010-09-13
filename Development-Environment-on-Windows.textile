@@ -2,7 +2,10 @@ I tried to test the new adapterfor Rails3  on Windows and thought it would be a 
 I didn't know where to put my documentation, so I created a new entry here in the wiki.  
 ( please tell me if I should put these information elsewhere ..  maybe I should create an Issue ?)
 -------------------------
-- Testing  sqlserver-adapter 3.0.0.beta1 with rails v3.0.0.beta4  on Windows XP on SQL Server 2005 (German)
+- Testing  sqlserver-adapter 3.0.0.beta1 
+   with ruby-odbc-099992pre3
+   with rails v3.0.0.beta4  
+   on Windows XP on SQL Server 2005 (German)
 
 ----  24.06.2010
 >>ruby -v
