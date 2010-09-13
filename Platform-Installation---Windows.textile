@@ -1,16 +1,21 @@
+h2. Moving From ADO To ODBC (thanks @adamdennis updated May 12 2010)
 
-h2. Moving From ADO To ODBC (thanks @adamdennis)
+The following are the versions and settings we have used on Windows 2003 RC2 Server and Windows 2008 x64 Server to connect our Ruby apps to MS SQL Server 2005 and 2008. We were using DBI/ADO but ADO is an arcane beast and we’re are getting better performance out of the ODBC connection. For a while we used DBI/DBD/DBD-ODBC. Now we just use the excellent activerecord-sqlserver-adapter and the equally good ruby-odbc gem from Christian Werner. 
+We also deploy our app to Linux boxes that need to use enterprise MS SQL Server databases so this method minimises our deployment problems.
 
-The following are the versions and settings we have used on Windows 2003 RC2 Server and Windows 2008 x64 Server to connect our Ruby apps to MS SQL Server 2005 / 2008. We were using DBI/ADO but ADO is an arcane beast and we’re are getting better performance out of the ODBC connection. We also deploy our app to Linux boxes that need to use enterprise MS SQL Server databases so using ODBC instead of ADO means we only have one deployment solution for Windows and Linux. PLEASE NOTE that if you have 0.2.x version of RubyDBI installed, you will need to remove it manually before installing the gems below by deleting the following files and folders:
+PLEASE NOTE that if you have an older version of RubyDBI installed, you will need to remove it manually before installing the gems below by deleting the following files and folders:
 C:\ruby\lib\ruby\site_ruby\1.8\dbi.rb
 C:\ruby\lib\ruby\site_ruby\1.8\dbi
 C:\ruby\lib\ruby\site_ruby\1.8\DBD
 
-Also remove any sqlserver-adapter bundled in your vendor/gems folder (if you have packed it in).
-gem install depreciated —version 2.0.1
-gem install dbi —version 0.4.4
-gem install dbd-odbc —version 0.2.5
+Also remove any sqlserver adapters bundled in your vendor/gems folder (if it has been packed it in).
+
+Windows Gems Required:
+gem install ruby-odbc-0.99991.gem 
 gem install activerecord-sqlserver-adapter 2.3.5
+
+Un*x requirements: 
+unixODBC 2.x or libiodbc 3.52 on UN*X
 
 Setup your DSN by running odbcad32.exe which is usually under C:\Windows\system32 (see note below).
 When setting the ODBC connection up make sure you create a SYSTEM DSN and not a USER DSN:
