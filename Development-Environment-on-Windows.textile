@@ -46,7 +46,7 @@ ror: 37000 (2750) [Microsoft][SQL Native Client][SQL Server]Spalte oder Paramete
 
 decimal only allows 38 digits on SQL Server 2005
 
-see https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/4967
+see "lighthouseapp":https://rails.lighthouseapp.com/projects/8994-ruby-on-rails/tickets/4967
 
 -------------------------------
 25.06.2010
@@ -108,13 +108,28 @@ This test tries to insert dates in the american dateformat in my database runnin
 
 When I change  @db_datetime_003 to an ISO8601 format  '2012-12-31T10:24:36.003'
 the test fails too:
+
 bc. test: For chronic data types with a usec finding existing DB objects should find 003 millisecond in the DB with before and after casting. (AdapterTestSqlserver) [C:/RailsTest/rails3test/vendor/plugins/adapters/sqlserver/test/cases/adapter_test_sqlserver.rb:225]:
 <"2012-12-31T10:24:36.003"> expected but was
 <"2012-12-31 10:24:36.003">.
 
 the test:
+
 bc. assert_equal @db_datetime_003, existing_003.datetime_before_type_cast
 
 so the test is comparing to a string and assumes that datetime_before_type_cast is also a string ?!?!
+
+ruby-odbc returns a ODBC::TimeStamp
+In the adapter:  handle_to_fields_and_rows_odbc will convert it to a string !!??
+
+bc.             row.each_with_index do |value, i|
+              if value.is_a? ODBC::TimeStamp
+                row[i] = value.to_sqlserver_string
+              end
+
+          def to_sqlserver_string
+            date, time, nanoseconds = to_s.split(' ')
+            "#{date} #{time}.#{sprintf("%03d",nanoseconds.to_i/1000000)}"
+          end
 
 
