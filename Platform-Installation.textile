@@ -30,8 +30,7 @@ h3. Homebrew All The Way w/unixODBC __[untested]__
 
 Hugh Evans wrote a simple article that details how far HomeBrew has come and possibly how simple it is to use now for the adapter.
 
-"Homebrew, FreeTDS and RubyODBC": http://hughevans.net/2009/11/05/homebrew-ruby-odbc
-
+"Homebrew, FreeTDS and RubyODBC":http://hughevans.net/2009/11/05/homebrew-ruby-odbc
 
 
 h2. Ubuntu Installation Notes
