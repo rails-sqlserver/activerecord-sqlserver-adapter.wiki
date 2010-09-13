@@ -63,7 +63,3 @@ index b212e7c..5f87898 100644
 
 -------------------------------
 25.06.2010
-
-  * DEFERRED: For abstract behavior with different language should do a date insertion when language is german.
-c:/Ruby19/lib/ruby/gems/1.9.1/gems/arel-0.4.0/lib/arel/engines/sql/relations/table.rb:25:in `rescue in initialize': SQLServer is not support
-ed by Arel. (RuntimeError)
