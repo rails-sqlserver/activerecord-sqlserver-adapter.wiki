@@ -153,7 +153,7 @@ The version in apt is compiled to dynamically load the odbc library at run time.
 First remove the apt package if you installed it.
 @sudo apt-get remove librubyodbc-ruby1.8@
 
-Get the latest source package from http://www.ch-werner.de/rubyodbc/.
+Get the latest source package from "http://www.ch-werner.de/rubyodbc/":http://www.ch-werner.de/rubyodbc/.
 
 Follow the instructions in the README, using the following command to disable dynamically loading the odbc library at runtime (the --disable-dlopen is the key bit):
 
