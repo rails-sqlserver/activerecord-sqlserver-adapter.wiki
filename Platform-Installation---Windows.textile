@@ -1,3 +1,49 @@
+
+h2. Moving From ADO To ODBC (thanks @adamdennis)
+
+The following are the versions and settings we have used on Windows 2003 RC2 Server and Windows 2008 x64 Server to connect our Ruby apps to MS SQL Server 2005 / 2008. We were using DBI/ADO but ADO is an arcane beast and we’re are getting better performance out of the ODBC connection. We also deploy our app to Linux boxes that need to use enterprise MS SQL Server databases so using ODBC instead of ADO means we only have one deployment solution for Windows and Linux. PLEASE NOTE that if you have 0.2.x version of RubyDBI installed, you will need to remove it manually before installing the gems below by deleting the following files and folders:
+C:\ruby\lib\ruby\site_ruby\1.8\dbi.rb
+C:\ruby\lib\ruby\site_ruby\1.8\dbi
+C:\ruby\lib\ruby\site_ruby\1.8\DBD
+
+Also remove any sqlserver-adapter bundled in your vendor/gems folder (if you have packed it in).
+gem install depreciated —version 2.0.1
+gem install dbi —version 0.4.4
+gem install dbd-odbc —version 0.2.5
+gem install activerecord-sqlserver-adapter 2.3.5
+
+Setup your DSN by running odbcad32.exe which is usually under C:\Windows\system32 (see note below).
+When setting the ODBC connection up make sure you create a SYSTEM DSN and not a USER DSN:
+Name: [used for dsn: in database.yaml]
+Description: [same as name?]
+Server: [windows name of machine]
+
+Some issues with MS ODBC
+- SQL Server 2005 was returning \000 after all big decimals and others. We connect via activerecord-sqlserver-adapter (2.3.5) and use dbd-odbc (0.2.5) and dbi (0.4.4). Finally found the solution tonight. When setting up your ODBC Datasource (DSN) in odbcad32.exe make sure that:
+“Perform translation for character data” is OFF.
+“Use regional settings when outputting currency, numbers, dates and times” is OFF.
+Turning the later one off fixed a lot of problems for us – we were blaming the adapter, but as mentioned above it was the MS ODBC driver trying to be smart.
+- On another server we were getting an error “no such file to load — odbc”. Fixed this by changing the “language of the SQL Server system messages to” English (was British English). Once again this is done in odbcad32.exe.
+
+IMPORTANT Windows 2008 Server Info:
+The 32-bit version of the Odbcad32.exe file is located in the systemdrive\Windows\SysWoW64 folder.
+The 64-bit version of the Odbcad32.exe file is located in the systemdrive\Windows\System32 folder.
+
+Delete any ODBC settings you may have made in the 64bit verison and then access the 32bit version and set up your services as normal
+
+The database.yaml file::
+production:
+adapter: sqlserver
+mode: ODBC
+dsn: [your_database_dsn] (what you name the connection when running odbcad32.exe above)
+database: [your_db_name]
+host: [windows name of machine]
+username: [your_sqlserver_user]
+password: [your_sqlserver_password]
+
+
+
+
 h2. Windows MS ODBC Problems?
 
 If you are finding that your column data (national varchar, text, decimal, etc) is coming back as binary or the data is truncated with "\000\000" or "\000"? The solution – when setting up your ODBC Datasource (DSN) in odbcad32.exe make sure that:
