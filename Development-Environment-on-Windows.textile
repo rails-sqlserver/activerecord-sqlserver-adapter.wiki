@@ -126,10 +126,16 @@ bc.             row.each_with_index do |value, i|
               if value.is_a? ODBC::TimeStamp
                 row[i] = value.to_sqlserver_string
               end
-
+which is defined in ...\sqlserver\lib\active_record\connection_adapters\sqlserver_adapter\core_ext\odbc.rb
           def to_sqlserver_string
             date, time, nanoseconds = to_s.split(' ')
             "#{date} #{time}.#{sprintf("%03d",nanoseconds.to_i/1000000)}"
           end
 
-
+and somewhere up in the chain it will converted into a Time value ...
+Is it expected, that the adapter stores datetime values as strings ?? ( for datetime_before_type_cast )
+but in which format ???
+- long english format
+- short english format
+- in the locale of the db 
+- as ISO8601 format  ???
