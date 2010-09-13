@@ -1,6 +1,6 @@
 h2. Moving From ADO To ODBC (thanks @adamdennis updated May 12 2010)
 
-The following are the versions and settings we have used on Windows 2003 RC2 Server and Windows 2008 x64 Server to connect our Ruby apps to MS SQL Server 2005 and 2008. We were using DBI/ADO but ADO is an arcane beast and we’re are getting better performance out of the ODBC connection. For a while we used DBI/DBD/DBD-ODBC. Now we just use the excellent activerecord-sqlserver-adapter and the equally good ruby-odbc gem from Christian Werner. 
+The following are the versions and settings we have used on Windows 2003 RC2 Server and Windows 2008 x64 Server to connect our Ruby apps to MS SQL Server 2005 and 2008. We were using DBI/ADO but ADO is an arcane beast and we’re are getting better performance out of the ODBC connection. For a while we used DBI/DBD/DBD-ODBC (I just like saying that). Now we just use the excellent activerecord-sqlserver-adapter and the equally good ruby-odbc gem from Christian Werner. 
 We also deploy our app to Linux boxes that need to use enterprise MS SQL Server databases so this method minimises our deployment problems.
 
 PLEASE NOTE that if you have an older version of RubyDBI installed, you will need to remove it manually before installing the gems below by deleting the following files and folders:
