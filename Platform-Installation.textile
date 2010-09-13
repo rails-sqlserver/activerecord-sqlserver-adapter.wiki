@@ -19,7 +19,7 @@ h3. FreeTDS
 This package implements the TDS protocol between SQL Server and the Ubuntu box.
 The Ubuntu packages for this are:
 
-@sudo apt-get install freetds-dev freetds-common tdsodbc@
+@sudo apt-get install freetds-dev tdsodbc@
 
 h3. UnixODBC 
 
