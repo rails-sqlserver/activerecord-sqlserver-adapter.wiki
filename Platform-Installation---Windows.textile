@@ -1,7 +1,6 @@
-
 h2. Rails 3, Ruby 1.9.2, Windows 2008, and SQL Server 2008 Tutorial (thanks Xavier Shay, Oct 10, 2010)
 
-This took me a while to figure out, especially since I’m not so great with either windows or SQL server, but in the end the process isn’t so difficult.
+"This took me a while to figure out, especially since I’m not so great with either windows or SQL server, but in the end the process isn’t so difficult.":
 http://rhnh.net/2010/10/10/rails-3-ruby-1-9-2-windows-2008-and-sql-server-2008-tutorial
 
 
