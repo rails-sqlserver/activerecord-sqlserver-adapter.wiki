@@ -1,12 +1,12 @@
-h1 Google Group
+h2. Google Group
 
 If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter
 
-== Platform Installation
+h2. Platform Installation
 
 This "section covers common details installation the low level platform specific libraries for us to talk to SQL Server":http://wiki.github.com/rails-sqlserver/activerecord-sqlserver-adapter/platform-installation. On unix this covers FreeTDS and unixODBC/iODBC. On windows the details cover most of the difficulties for installing ruby and compiling native odbc extensions.
 
-== New TinyTds (:dblib) Connection Mode
+h2. New TinyTds (:dblib) Connection Mode
 
 
 
