@@ -8,6 +8,8 @@
 
 * You must include a :dataserver option. This name matches what is in freetds.conf. Unlike ODBC, there is no way to avoid a 1-to-1 mapping of this name, akin to a DSN'less configuration.
 
+* Remove any "client charset" stuff from your freetds.conf file, even if it lines up with the one you want to use. We have reports it can cause issues.
+
 * Example database.yml file.
 
       development:
