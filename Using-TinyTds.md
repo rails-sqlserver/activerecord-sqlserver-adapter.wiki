@@ -1,0 +1,17 @@
+* Make sure you have FreeTDS compiled with iconv support or you will have issue using other encodings.
+
+* If moving from ODBC, make sure to specify a :database option. Especially if your user does not have a default database.
+
+* Make sure to set "tds version" to 8.0 in your freetds.conf. To find out where this is for the system wide configuration, use "tsql -C" to find out where it is. Other possible locations include your ~/.freetds.conf.
+
+* You must include a :dataserver option. This name matches what is in freetds.conf. Unlike ODBC, there is no way to avoid a 1-to-1 mapping of this name, akin to a DSN'less configuration.
+
+* Example database.yml file.
+
+    development:
+      adapter: sqlserver
+      mode: dblib
+      dataserver: sql2008 (from freetds.conf)
+      database: myapp_development
+      username: sa
+      password: secret
