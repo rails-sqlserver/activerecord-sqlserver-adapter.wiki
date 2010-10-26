@@ -1,4 +1,4 @@
-== Google Group
+h1 Google Group
 
 If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter
 
