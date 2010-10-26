@@ -8,10 +8,10 @@
 
 * Example database.yml file.
 
-    development:
-      adapter: sqlserver
-      mode: dblib
-      dataserver: sql2008 (from freetds.conf)
-      database: myapp_development
-      username: sa
-      password: secret
+      development:
+        adapter: sqlserver
+        mode: dblib
+        dataserver: sql2008 (from freetds.conf)
+        database: myapp_development
+        username: sa
+        password: secret
