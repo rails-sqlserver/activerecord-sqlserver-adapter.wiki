@@ -8,7 +8,7 @@ This "section covers common details installation the low level platform specific
 
 h2. New TinyTds (:dblib) Connection Mode
 
-
+All "details related to using TinyTds as the low level connection mode":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
 
 
 
