@@ -1,3 +1,5 @@
+* Does this mean ODBC of any sort is no longer required? Yes! Only having FreeTDS is required.
+
 * Make sure you have FreeTDS compiled with iconv support or you will have issue using other encodings.
 
 * If moving from ODBC, make sure to specify a :database option. Especially if your user does not have a default database.
