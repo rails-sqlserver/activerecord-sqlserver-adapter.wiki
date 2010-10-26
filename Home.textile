@@ -1,3 +1,0 @@
-There is not much here yet, but we are working on detail instruction on installing all the needed parts to have UNIX systems talk to SQL Server. Details can be found on the "Platform Installation":http://wiki.github.com/rails-sqlserver/activerecord-sqlserver-adapter/platform-installation page. Remember this is a wiki, please add your own guides and helpful advice here.
-
-You are welcome to the discussion group on "google":http://groups.google.com/group/rails-sqlserver-adapter
