@@ -10,6 +10,8 @@ h2. New TinyTds (:dblib) Connection Mode
 
 All "details related to using TinyTds as the low level connection mode":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
 
+h2. Rails DB Rake Tasks
 
+If your connecting from a unix system and running rake tasks for testing, cloning your DB can be a pain. "This will make it easier":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Rails-DB-Rake-Tasks
 
 
