@@ -19,3 +19,6 @@
         database: myapp_development
         username: sa
         password: secret
+        timeout: 5000
+
+* TinyTds is the first connection mode that correctly uses the :timeout option in database.yml. Make sure it is what you want and remember 5000 = 5 seconds. TinyTds only supports whole number timeouts.
