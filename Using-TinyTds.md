@@ -21,4 +21,4 @@
         password: secret
         timeout: 5000
 
-* TinyTds is the first connection mode that correctly uses the :timeout option in database.yml. Make sure it is what you want and remember 5000 = 5 seconds. TinyTds only supports whole number timeouts.
+* TinyTds is the first connection mode that correctly uses the :timeout option in database.yml. Double check and make sure it is what you want. Also remember 5000 == 5 seconds. TinyTds only supports whole number timeouts and does the conversion for you.
