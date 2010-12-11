@@ -1,3 +1,7 @@
+h2. TinyTDS Note
+
+Current versions of the adapter use TinyTDS rendering much of this documentation obsolete. I haven't had a chance to use the adapter with TinyTDS yet so I haven't updated this documentation. Anyone with experience with TinyTDS on Ubuntu is free to modify this stuff. -- Scott
+
 h2. Configure SQL Server 2008 
 
 By default the server does not listen on a TCP port. Enable it following
