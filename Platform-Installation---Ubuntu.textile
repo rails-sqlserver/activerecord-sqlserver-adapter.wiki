@@ -1,6 +1,6 @@
 h2. TinyTDS Note
 
-Current versions of the adapter use TinyTDS rendering much of this documentation obsolete. I haven't had a chance to use the adapter with TinyTDS yet so I haven't updated this documentation. Anyone with experience with TinyTDS on Ubuntu is free to modify this stuff. -- Scott
+Current versions of the adapter use TinyTDS rendering much of this documentation obsolete.  You can still follow this guide but should be able to skip the Unix ODBC sections.  Then look at [[Using TinyTDS]] for more info. 
 
 h2. Configure SQL Server 2008 
 
@@ -12,7 +12,7 @@ h2. FreeTDS
 This package implements the TDS protocol between SQL Server and the Ubuntu box.
 The Ubuntu packages for this are:
 
-@sudo apt-get install freetds-dev tdsodbc@
+@sudo apt-get install freetds-dev freetds-bin tdsodbc@
 
 h2. UnixODBC 
 
