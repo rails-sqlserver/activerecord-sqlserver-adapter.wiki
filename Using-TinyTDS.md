@@ -4,7 +4,7 @@
 
 * If moving from ODBC, make sure to specify a :database option. Especially if your user does not have a default database.
 
-* Make sure to set "tds version" to 8.0 in your freetds.conf. To find out where this is for the system wide configuration, use "tsql -C" to find out where it is. Other possible locations include your ~/.freetds.conf.
+* Make sure to set "tds version" to 8.0 in your freetds.conf. To find out where this is for the system wide configuration, use "tsql -C" to find out where it is. Other possible locations include your ~/.freetds.conf. IMPORTANT: If you do not do this, it is very likely that all your primary key will be wrong! In most case the id column will be assigned a value of 19 for every insert.
 
 * You must include a :dataserver option. This name matches what is in freetds.conf. Unlike ODBC, there is no way to avoid a 1-to-1 mapping of this name, akin to a DSN'less configuration.
 
