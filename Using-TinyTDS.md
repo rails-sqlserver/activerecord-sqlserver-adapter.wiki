@@ -21,6 +21,6 @@
         password: secret
         timeout: 5000
 
-* TinyTDS is the first connection mode that correctly uses the :timeout option in database.yml. Double check and make sure it is what you want. Also remember 5000 == 5 seconds. TinyTDS only supports whole number timeouts and does the conversion for you.
+* TinyTDS is the first connection mode that correctly uses the :timeout option in database.yml. Double check and make sure it is what you want. Also remember 5000 == 5 seconds. TinyTDS only supports whole number timeouts and does the conversion for you. REMEMBER to take the timeout option out of freetds.conf file. We have found it causes issues there.
 
 * In a production environment, it is common to run your application process under another user like www or apache. This user will need to find your freetds.conf file or TinyTDS will not connect. There are a few ways of doing this. First try setting a FREETDS environment variable in apache to the path of your freetds.conf. Another way is to make sure you freetds.conf is in a standard search directory like /usr/local/etc. This page sums up all of your options. http://www.freetds.org/userguide/freetdsconf.htm
