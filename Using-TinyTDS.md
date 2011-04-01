@@ -10,7 +10,7 @@
 
 * Remove any "client charset" stuff from your freetds.conf file, even if it lines up with the one you want to use. We have reports it can cause issues.
 
-* Example database.yml file.
+* Example database.yml file. The "mode: dblib" is optional in both the latest 2.x/3.x version as DBLIB is now the default connection mode. The "azure: true" is only needed when connecting to SQL Azure.
 
       development:
         adapter: sqlserver
@@ -20,6 +20,7 @@
         username: sa
         password: secret
         timeout: 5000
+        azure: true
 
 * TinyTDS is the first connection mode that correctly uses the :timeout option in database.yml. Double check and make sure it is what you want. Also remember 5000 == 5 seconds. TinyTDS only supports whole number timeouts and does the conversion for you. REMEMBER to take the timeout option out of freetds.conf file. We have found it causes issues there.
 
