@@ -16,4 +16,4 @@ If your connecting from a unix system and running rake tasks for testing, clonin
 
 h2. Using SQL Azure
 
-The "collective information for using the SQL Server Adapter with SQL Azure":Using Azure
+The "collective information for using the SQL Server Adapter with SQL Azure":[[Using Azure]]
