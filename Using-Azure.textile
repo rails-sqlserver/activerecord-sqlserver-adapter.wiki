@@ -2,7 +2,7 @@ Version 3.0.12 and up of the adapter is compatible with SQL Azure.
 
 You must use the DBLIB connection mode which uses the TinyTDS gem. Please read both the [[Using TinyTDS]] wiki page and the "Using TinyTDS with Azure":https://github.com/rails-sqlserver/tiny_tds section of the TinyTDS README file. TL;DR, you must be using the latest FreeTDS 0.91 compiled with OpenSSL. Also, you must use "azure: true" in the database.yml.
 
-All tables need a clustered index. This means that if you use :id => false in your schema statements for things like join tables you will get an "Tables without a clustered index are not supported..." message when inserting data. The solution is easy, just add a :primary_key field of some type, since they are automatically clustered. Or you can create your own clustered index to match your own needs. IMPORTANT, the [schema_migrations] table will need an you to add this too.
+All tables need a clustered index. This means that if you use :id => false in your schema statements for things like join tables you will get a "Tables without a clustered index are not supported..." message when inserting data. The solution is easy, just add a :primary_key field of some type, since they are automatically clustered. Or you can create your own clustered index to match your own needs. IMPORTANT, the [schema_migrations] table will a clustered index. I fund this works quite well.
 
 <pre><code>CREATE CLUSTERED INDEX [idx_schema_migrations_version] ON [schema_migrations] ([version])</code></pre>
 
