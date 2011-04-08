@@ -41,7 +41,7 @@ The 64-bit version of the Odbcad32.exe file is located in the systemdrive\Window
 
 Delete any ODBC settings you may have made in the 64bit verison and then access the 32bit version and set up your services as normal
 
-The database.yaml file::
+Your app's config/database.yml file::
 production:
 adapter: sqlserver
 mode: ODBC
