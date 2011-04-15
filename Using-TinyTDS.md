@@ -11,27 +11,29 @@
 * Remove any "client charset" stuff from your freetds.conf file, even if it lines up with the one you want to use. We have reports it can cause issues.
 
 * Example database.yml file. The "mode: dblib" is optional in both the latest 2.x/3.x version as DBLIB is now the default connection mode. The "azure: true" is only needed when connecting to SQL Azure.
-
-      development:
-        adapter: sqlserver
-        mode: dblib
-        dataserver: sql2008ds # Can be name from freetds.conf, host or instance like 'localhost\SQLEXPRESS'
-        host: mydb.net # Used if dataserver is blank.
-        port: 1433 # Use if diffferent than default 1433. Only used with host option.
-        database: myapp_development
-        username: sa
-        password: secret
-        timeout: 5000
-        azure: true
+<pre>
+    development:
+      adapter: sqlserver
+      mode: dblib
+      dataserver: sql2008ds # Can be name from freetds.conf, host or instance like 'localhost\SQLEXPRESS'
+      host: mydb.net # Used if dataserver is blank.
+      port: 1433 # Use if diffferent than default 1433. Only used with host option.
+      database: myapp_development
+      username: sa
+      password: secret
+      timeout: 5000
+      azure: true
+</pre>
 
 * So putting this all together, if you have a database at mydb.net, this should be all you need in database.yml since :dblib is the default connection mode now.
-
-      development:
-        adapter: sqlserver
-        host: mydb.net
-        database: myapp_development
-        username: sa
-        password: secret
+<pre>
+    development:
+      adapter: sqlserver
+      host: mydb.net
+      database: myapp_development
+      username: sa
+      password: secret
+</pre>
 
 * TinyTDS is the first connection mode that correctly uses the :timeout option in database.yml. Double check and make sure it is what you want. Also remember 5000 == 5 seconds. TinyTDS only supports whole number timeouts and does the conversion for you. REMEMBER to take the timeout option out of freetds.conf file. We have found it causes issues there.
 
