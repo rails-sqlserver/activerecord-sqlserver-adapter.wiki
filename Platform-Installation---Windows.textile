@@ -13,9 +13,7 @@ Using TinyTDS on Windows is a little bit difficult, as there is no precompiled b
 But starting with TinyTDS 0.4.5 Ken solved the problem with some help of Luis Lavena: TinyTDS 0.4.5 comes with a precompiled library of FreeTDS for Windows, so there is no need to hazzle with installing FreeTDS.
 
 Just install TinyTDS with:
-<pre>
-  C:\> gem install tiny_tds
-</pre>
+<pre>  C:\> gem install tiny_tds </pre>
 
 Set up your database.yml:
 <pre>
