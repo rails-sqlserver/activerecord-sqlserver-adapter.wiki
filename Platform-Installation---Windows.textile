@@ -1,3 +1,44 @@
+h2. Using TinyTDS as connection option
+
+Ken created a wonderful, simple and high-performance alternative to ruby-odbc.
+His gem TinyTds talks directly to the database server using the TDS protocol eliminating some of the cumbersomeness setting up a connection.
+
+OLD WAY:
+Unix :   Rails -> ActiveRecord -> ActiveRecord-Sqlserver-Adapter -> ruby-odbc -> unixODBC -> FreeTDS -> TDS protocol on the wire -> SQL Server 
+
+NEW WAY
+Unix :   Rails -> ActiveRecord -> ActiveRecord-Sqlserver-Adapter -> *TinyTDS* -> FreeTDS -> TDS protocol on the wire -> SQL Server 
+
+Using TinyTDS on Windows is a little bit difficult, as there is no precompiled binary of FreeTDS for Windows.
+But starting with TinyTDS 0.4.5 Ken solved the problem with some help of Luis Lavena: TinyTDS 0.4.5 comes with a precompiled library of FreeTDS for Windows, so there is no need to hazzle with installing FreeTDS.
+
+Just install TinyTDS with:
+<pre>
+  C:\> gem install tiny_tds
+</pre>
+
+Set up your database.yml:
+<pre>
+    development:
+      adapter: sqlserver
+      host: mydb.net
+      database: myapp_development
+      username: sa
+      password: secret
+</pre>
+
+And it works! Great ! Many Thanks to Ken and Luis !
+
+Additional Note:
+when using text/ntext fields with more than 2000 ? chars still need to set an option in a freetds.conf
+Create a textfile named freetds.conf in your personal %APPDATA% path with an "text size" entry e.g.:
+<pre>
+[global]
+	text size=10000  
+</pre>
+
+
+
 h2. Rails 3, Ruby 1.9.2, Windows 2008, and SQL Server 2008 Tutorial (thanks Xavier Shay, Oct 10, 2010)
 
 "This took me a while to figure out, especially since I’m not so great with either windows or SQL server, but in the end the process isn’t so difficult.":http://rhnh.net/2010/10/10/rails-3-ruby-1-9-2-windows-2008-and-sql-server-2008-tutorial
@@ -64,8 +105,7 @@ If you are finding that your column data (national varchar, text, decimal, etc) 
 Thanks to @adamdennis for this.
 
 
-h2. Ruby 1.9.1 on Rails 2.3.5 on Windows XP  
-[currently under test / March 2010]
+h2. Ruby 1.9.1 on Rails 2.3.5 on Windows XP  [March 2010]
 
 Before installing activerecord-sqlserver-adapter you have to install the "ruby-odbc gem":http://www.ch-werner.de/rubyodbc/
 But beware ! It needs a C - compiler for installation. 
