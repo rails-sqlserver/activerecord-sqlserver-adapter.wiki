@@ -1,7 +1,7 @@
 h2. Using TinyTDS as connection option (April 2011)
 
 Ken created a wonderful, simple and high-performance alternative to ruby-odbc.
-His gem TinyTds [https://github.com/rails-sqlserver/tiny_tds] talks directly to the database server using the TDS protocol eliminating some of the cumbersomeness setting up a connection.
+His gem TinyTds [[https://github.com/rails-sqlserver/tiny_tds]] talks directly to the database server using the TDS protocol eliminating some of the cumbersomeness setting up a connection.
 
 OLD WAY:
 Unix :   Rails -> ActiveRecord -> ActiveRecord-Sqlserver-Adapter -> ruby-odbc -> unixODBC -> FreeTDS -> TDS protocol on the wire -> SQL Server 
