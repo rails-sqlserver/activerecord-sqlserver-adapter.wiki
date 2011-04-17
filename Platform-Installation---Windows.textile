@@ -13,26 +13,27 @@ Using TinyTDS on Windows is a little bit difficult, as there is no precompiled b
 But starting with TinyTDS 0.4.5 Ken solved the problem with some help of Luis Lavena: TinyTDS 0.4.5 comes with a precompiled library of FreeTDS for Windows, so there is no need to hazzle with installing FreeTDS.
 
 Just install TinyTDS with:
-<pre>  C:\> gem install tiny_tds </pre>
+<pre>C:\> gem install tiny_tds</pre>
 
 Set up your database.yml:
-<pre>development:
-  adapter: sqlserver
-  host: mydb.net
-  database: myapp_development
-  username: sa
-  password: secret
-</pre>
+```yaml
+    development:
+      adapter: sqlserver
+      host: mydb.net
+      database: myapp_development
+      username: sa
+      password: secret
+```
 
 And it works! Great ! Many Thanks to Ken and Luis !
 
 Additional Note:
 when using text/ntext fields with more than 2000 ? chars still need to set an option in a freetds.conf
 Create a textfile named freetds.conf in your personal %APPDATA% path with an "text size" entry e.g.:
-<pre>
-[global]
-	text size=10000  
-</pre>
+```ini
+    [global]
+    text size=10000  
+```
 
 
 
