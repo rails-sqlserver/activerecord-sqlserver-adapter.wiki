@@ -16,13 +16,12 @@ Just install TinyTDS with:
 <pre>  C:\> gem install tiny_tds </pre>
 
 Set up your database.yml:
-<pre>
-    development:
-      adapter: sqlserver
-      host: mydb.net
-      database: myapp_development
-      username: sa
-      password: secret
+<pre>development:
+  adapter: sqlserver
+  host: mydb.net
+  database: myapp_development
+  username: sa
+  password: secret
 </pre>
 
 And it works! Great ! Many Thanks to Ken and Luis !
