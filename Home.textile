@@ -1,7 +1,3 @@
-h2. If All Else Fail - Join The Google Group
-
-If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter and ask away! If your message does not show up right away, do not worry. New members are moderated and usually approved for posting in a few minutes.
-
 h2. TinyTDS - DBLIB Connection Mode
 
 All the "details related to using TinyTDS":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
@@ -17,3 +13,7 @@ The rake tasks bundled with rails for creating and destroying your database are 
 h2. Using SQL Azure
 
 The "collective information for using the SQL Server Adapter with SQL Azure":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-Azure
+
+h2. Join The Google Group
+
+If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter and ask away! If your message does not show up right away, do not worry. New members are moderated and usually approved for posting in a few minutes.
