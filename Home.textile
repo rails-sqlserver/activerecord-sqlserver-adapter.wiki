@@ -1,18 +1,18 @@
-h2. Google Group
+h2. If All Else Fail - Join The Google Group
 
-If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter
+If you do not find any answers here, "join the group on google":http://groups.google.com/group/rails-sqlserver-adapter and ask away! If your message does not show up right away, do not worry. New members are moderated and usually approved for posting in a few minutes.
 
-h2. Platform Installation
+h2. TinyTDS - DBLIB Connection Mode
+
+All the "details related to using TinyTDS":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
+
+h2. Legacay Platform Installation - ODBC Connection Modes
 
 This "section covers common details installation the low level platform specific libraries for us to talk to SQL Server":http://wiki.github.com/rails-sqlserver/activerecord-sqlserver-adapter/platform-installation. On unix this covers FreeTDS and unixODBC/iODBC. On windows the details cover most of the difficulties for installing ruby and compiling native odbc extensions.
 
-h2. New TinyTds (:dblib) Connection Mode
-
-All "details related to using TinyTds as the low level connection mode":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
-
 h2. Rails DB Rake Tasks
 
-If your connecting from a unix system and running rake tasks for testing, cloning your DB can be a pain. "This will make it easier":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Rails-DB-Rake-Tasks
+The rake tasks bundled with rails for creating and destroying your database are not suited for the different platforms and SQL Server. If your connecting from a unix system and running rake tasks for testing, cloning your DB can be a pain. "This will make it easier":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Rails-DB-Rake-Tasks
 
 h2. Using SQL Azure
 
