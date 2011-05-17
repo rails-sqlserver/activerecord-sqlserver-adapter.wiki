@@ -1,6 +1,7 @@
 
-
 h2. TinyTDS Tenderfoot
+
+Stop worrying about RubyODBC/unixODBC/iODBC/AnyODBC and do things the easy way!
 
 Detailed information about TinyTDS can be found at the "project's README":https://github.com/rails-sqlserver/tiny_tds on github. Now to the basics.
 
