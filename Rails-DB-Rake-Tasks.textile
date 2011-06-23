@@ -2,7 +2,7 @@ As of 2.3.6 of the adapter, we are now compliant with the rake task interfaces i
 
 The only problem is that the we have not yet committed patches upstream to rails to remove Windows specific command interpolation from their databases.rake task. So, we have to do two things to get you up and running. First, here is an extension to Rake that allows us to method chain tasks.
 
-**FYI, the [AdventureWorks.Ruby project](https://github.com/rails-sqlserver/AdventureWorks.Ruby) has a great example of this process.**
+**FYI, the AdventureWorks.Ruby project has a great example of this process. https://github.com/rails-sqlserver/AdventureWorks.Ruby**
 
 <script src="http://gist.github.com/414494.js"></script>
 ```ruby
