@@ -10,6 +10,10 @@ h2. Rails DB Rake Tasks
 
 The rake tasks bundled with rails for creating and destroying your database are not suited for the different platforms and SQL Server. If your connecting from a unix system and running rake tasks for testing, cloning your DB can be a pain. "This will make it easier":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Rails-DB-Rake-Tasks
 
+h2. Using GUID's As Primary Keys
+
+"Reading GUID columns works fine, but here is how to use them as your primary keys and have them set automatically for new records.":https://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-GUID's-As-Primary-Keys
+
 h2. Using SQL Azure
 
 The "collective information for using the SQL Server Adapter with SQL Azure":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-Azure
