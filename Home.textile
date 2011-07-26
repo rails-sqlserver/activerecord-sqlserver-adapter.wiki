@@ -2,7 +2,7 @@ h2. TinyTDS - DBLIB Connection Mode
 
 All the "details related to using TinyTDS":http://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/Using-TinyTds for the adapter.
 
-h2. Legacay Platform Installation - ODBC Connection Modes
+h2. Legacy Platform Installation - ODBC Connection Modes
 
 This "section covers common details installation the low level platform specific libraries for us to talk to SQL Server":http://wiki.github.com/rails-sqlserver/activerecord-sqlserver-adapter/platform-installation. On unix this covers FreeTDS and unixODBC/iODBC. On windows the details cover most of the difficulties for installing ruby and compiling native odbc extensions.
 
