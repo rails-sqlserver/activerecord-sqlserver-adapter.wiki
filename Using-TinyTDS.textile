@@ -1,9 +1,10 @@
-
 h2. TinyTDS Tenderfoot
 
 Stop worrying about RubyODBC/unixODBC/iODBC/AnyODBC and do things the easy way!
 
-Detailed information about TinyTDS can be found at the "project's README":https://github.com/rails-sqlserver/tiny_tds on github. Now to the basics.
+*UPDATE: FreeTDS 0.91 is required for 3.1 and higher versions of the adapter!* "Find out why!":https://github.com/rails-sqlserver/tiny_tds/issues/41
+
+Detailed information about TinyTDS can be found at the "project's README":https://github.com/rails-sqlserver/tiny_tds on github. Pay special attention to the *FreeTDS Compatibility & Configuration* section for common question on configuring FreeTDS.
 
 Start off by installing the gem. If you are on Windows, we precompile binaries for Ruby 1.8.7 and 1.9.2 for x86-mingw32. The precompiled gem includes the latest static version of FreeTDS too, so no compilation is needed. If you are not on Windows, installing the TinyTDS gem will require that you have FreeTDS installed and available in your PATH.
 
