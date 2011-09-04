@@ -93,7 +93,7 @@ If you are using TinyTDS 0.4.5 and FreeTDS 0.91, the freetds.conf file can be to
 
 * The freetds.conf file default location can be found by using "tsql -C". FreeTDS also looks for a conf file in your home directory and in /etc. The precompiled windows binaries have the conf dir set to "C:\Sites". The placement for this file can be customized using the FREETDS environment variable. "This page sums up all of your options.":http://www.freetds.org/userguide/freetdsconf.htm
 
-* Set "tds version" to 8.0 in your freetds.conf. If you do not do this, it is very likely that all your primary key will be wrong! In most case the id column will be assigned a value of 19 for every insert.
+* Set "tds version" to 7.1 in your 0.91 freetds.conf and 8.0 in your 0.82 freetds.conf file. Basically 7.1/8.0 are the same TDS version but 7.1 is the proper name which changed in the latest 0.91 of FreeTDS. If you think you need 7.1/9.0 of TDS version for proper 2005 and up data types, YOU ARE WRONG! See the "FreeTDS Compatibility & Configuration" section of the TinyTDS README for details. If you do not do this, it is very likely that all your primary key will be wrong! In most case the id column will be assigned a value of 19 for every insert. It is also likely many other things will not work and your god will kill a kitten.
 
 * In a production environment, it is common to run your application process under another user like www or apache. This user will need to find your freetds.conf. Either make sure to put it in a standard place mentioned above or configure a custom environment variable.
 
