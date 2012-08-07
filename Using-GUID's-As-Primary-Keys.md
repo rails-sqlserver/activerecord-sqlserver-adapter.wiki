@@ -14,3 +14,7 @@ class SqlServerEdgeSchema < ActiveRecord::Base
   
 end
 ```
+
+## Related Information
+* [Rails Core Group - UUID Primary Keys For ActiveRecord](https://groups.google.com/forum/?fromgroups#!topic/rubyonrails-core/uvgu6B7ANuM)
+* [No SQL Server System Function For Unique Identifiers](http://blog.sqlauthority.com/2007/03/25/sql-server-identity-vs-scope_identity-vs-ident_current-retrieve-last-inserted-identity-of-record/)
