@@ -10,3 +10,5 @@ SQL Azure has no system sp_MSforeachtable stored procedure. The adapter makes us
 this code "https://gist.github.com/893599":https://gist.github.com/893599
 
 Currently TinyTDS does not have a native gem for Windows that includes static libs of OpenSSL, which is required for FreeTDS to connect to Azure. It is planned that this will happen at some point. Till then, Windows users might find this Microsoft TechNet Wiki article useful "Connecting to SQL Azure from Ruby Applications":http://social.technet.microsoft.com/wiki/contents/articles/connecting-to-sql-azure-from-ruby-applications.aspx
+
+Do not use `username@server.database.windows.net` for the username connection option! You must use the shorter `username@server` instead!
