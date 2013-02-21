@@ -73,9 +73,23 @@ Because the SQL Server adapter is used on both Windows and Unix platforms, the l
 
 h2. Troubleshooting Connections
 
-If you are using a named instance like "localhost\SQLEXPRESS", you must use the "dataserver" configuration.
+Be sure that the TCP/IP protocol is enabled for the server you're trying to connect to. If you are using a named instance like "localhost\SQLEXPRESS", you must use the "dataserver" configuration. However some instances of SQL Server will use dynamically allocated ports (as opposed to statically allocated) meaning connections over port 1433 will not work(unless by chance that happens to be the port that was allocated). To fix this you have 2 options: either change the server's settings to use static ports(you can manually configure it to use 1433) or find out which port is being used. 
 
+To change the server's settings see "this page":http://support.microsoft.com/kb/823938. There are multiple ways to figure out the port the server is listening on. The easiest is to check the following registry entry:
+<pre>
+<code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Microsoft SQL Server\(InstanceName)\MSSQLServer\SuperSocketNetLib\TCP</code>
+</pre>If this value is not set, double check that TCP/IP is enabled for the server. Once you have the port number you can connect to it with :host and :port options.<pre>
+<code>
+local = {
+	:username => "username",
+	:password => "password",
+	:host => 'localhost',
+	:port => your_port_number
+}
+</code>
+</pre>
 
+Also note that if you're still having issues, set an environment variable called 'TDSDUMP'(if it's not set) to a file on your machine, this will direct the FreeTDS debug logs to that file and you can see what's going on.
 
 h2. Compiling FreeTDS
 
