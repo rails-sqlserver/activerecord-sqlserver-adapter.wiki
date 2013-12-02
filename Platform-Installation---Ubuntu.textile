@@ -82,6 +82,17 @@ CPReuse         =
 FileUsage       = 1
 </pre>
 
+or 
+Ubuntu after to 12.04 has a different odbc path.
+<pre>
+[FreeTDS]
+Description     = TDS driver (Sybase/MS SQL)
+Driver = /usr/lib/x86_64-linux-gnu/odbc/libtdsodbc.so
+Setup = /usr/lib/x86_64-linux-gnu/odbc/libtdsS.so
+CPTimeout       =
+CPReuse         =
+FileUsage       = 1
+</pre>
 h2. Create the ODBC entries for you databases
 
 ODBC DSN entries are defined in /etc/odbc.ini.
