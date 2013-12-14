@@ -84,6 +84,7 @@ Next, here are the overrides for each task in a default rails application. Some 
 
     end
 ```
+
 h2. An Example That Clones A Legacy Database For Testing.
 
 I use this on my SQL Server 2000 database to clone a legacy database that can not be represented by the schema.rb due to views, stored procedures, and many other things. This solution assumes two important things. First that you are developing your rails application from a unix'y system, who doesn't? Second that you have taken the time to instally Cygwin and OpenSSH on your target development Windows database box. I wont even cover that topic, consult your local Google index. 
