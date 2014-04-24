@@ -1,6 +1,6 @@
 To make it clear which versions are tested and compatible, please add anything you've tested to the matrix. 
 
-activerecord-sqlserver-adapter version | Rails Version | number of errors | gist of errors
+activerecord-sqlserver-adapter version | Rails Version | number of errors | issue
 -------------------------------------- | ------------- | ---------------- | ---------------
  | 3.2.0 | ? |
  | 3.2.1 | ? |
@@ -20,9 +20,9 @@ activerecord-sqlserver-adapter version | Rails Version | number of errors | gist
  | 3.2.7 | ? |
  | 3.2.8 | ? |
  | 3.2.9 | ? |
- | 4.0.0 | ? |
- | 4.0.1 | ? |
- 4.0.pre | 4.0.2 | 1 | 
- | 4.0.3 | ? |
- | 4.0.4 | ? |
+ 4.0.pre | 4.0.0 | 0 |
+ 4.0.pre| 4.0.1 | 1 | #306
+ 4.0.pre | 4.0.2 | 1 |  #306
+4.0.pre | 4.0.3 | 1 |  #306
+4.0.pre | 4.0.4 | 2 | #306 #324
  | 4.1.0 | ? |
