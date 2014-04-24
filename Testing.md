@@ -22,7 +22,7 @@ activerecord-sqlserver-adapter version | Rails Version | number of errors | gist
  | 3.2.9 | ? |
  | 4.0.0 | ? |
  | 4.0.1 | ? |
- | 4.0.2 | ? |
+ 4.0.pre | 4.0.2 | 1 | 
  | 4.0.3 | ? |
  | 4.0.4 | ? |
  | 4.1.0 | ? |
