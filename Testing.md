@@ -25,4 +25,4 @@ activerecord-sqlserver-adapter version | Rails Version | number of errors | issu
  4.0.pre | 4.0.2 | 1 |  #306
 4.0.pre | 4.0.3 | 1 |  #306
 4.0.pre | 4.0.4 | 2 | #306 #324
- | 4.1.0 | ? |
+ 4.1.0.pre | 4.1.0 | 18 | https://gist.github.com/annaswims/11242133
