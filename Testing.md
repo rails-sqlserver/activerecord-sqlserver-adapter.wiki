@@ -1,5 +1,7 @@
 To make it clear which versions are tested and compatible, please add anything you've tested to the matrix. 
 
+I've run tests using ruby 2.0.0 and ruby 2.1.2
+
 activerecord-sqlserver-adapter version | Rails Version | number of errors | issue
 -------------------------------------- | ------------- | ---------------- | ---------------
  | 3.2.0 | ? |
