@@ -1,5 +1,3 @@
-# How to run SQL Server in a Docker container
-
 If you want to report a bug or test a pull request locally you might need SQL Server database to be running locally to test/validate your changes/issue.
 
 Docker can help you getting a SQL Server instance up and running locally without much effort.
