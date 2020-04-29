@@ -1,5 +1,3 @@
-# How to report a bug
-
 Bugs should be reported with as much information as possible so please follow the template guidelines a better bug report.
 
 ## Minimal reproducible script
