@@ -59,4 +59,4 @@ end
 
 If you do not have SQL Server running locally and want to test you reproducible script, you can use Docker to spawn a new container and do your tests.
 
-See [here](https://github.com/rails-sqlserver/activerecord-sqlserver-adapter/wiki/How-to-run-SQL-Server-in-a-Docker-container) how to create a new SQL Server instance using Docker.
+See [[How to run SQL Server in a Docker container]].
