@@ -53,6 +53,8 @@ class TestBugTest < Minitest::Test
 end
 ```
 
+Make the necessary changes to demonstrate the issue. You can execute it by running `ruby the_file.rb` in your terminal. If all goes well, you should see your test case failing.
+
 ## Run SQL Server
 
 If you do not have SQL Server running locally and want to test you reproducible script, you can use Docker to spawn a new container and do your tests.
